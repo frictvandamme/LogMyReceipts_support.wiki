@@ -1,4 +1,3 @@
-LogMyReceipts App Support
 
 Thank you for using LogMyReceipts!
 
